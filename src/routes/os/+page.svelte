@@ -48,7 +48,6 @@
 	let dragging = $state(false);
 	let windowComps = [];
 	let hostname = $state(null);
-	const proApi = '/launch?resource={url}&type=prism&car=libbyRaw&autoSW=false';
 	function startNavResize(e) {
 		dragging = true;
 		temp = navSizeMulti;
@@ -106,7 +105,7 @@
 		},
 		{
 			id: 3,
-			url: `https://${hostname}/pyrite/?api=https%3A%2F%2F${hostname}${proApi}`,
+			url: `https://${hostname}/pyrite/`,
 			name: 'Pyrite',
 			icon: p,
 			height: '50%',

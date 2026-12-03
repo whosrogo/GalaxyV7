@@ -3094,7 +3094,7 @@ var A,
 			let E = { build: '667cf55', version: '2.0.0-alpha' };
 			((globalThis.$cinnabarLoadController = B),
 				(globalThis.$cinnabarLoadClient = Q),
-				(globalThis.$cinnabarLoadWorker = C),
+				(globalThis.$purLoadWorker = C),
 				(globalThis.$cinnabarVersion = E),
 				'document' in globalThis && document?.currentScript && document.currentScript.remove());
 		},
@@ -4847,9 +4847,7 @@ self.WASM = '${g}';`),
 							Error('All clients returned an invalid MessagePort.')
 						);
 					return (
-						console.warn(
-							'mux: failed to get a mux SharedWorker MessagePort within 1s, retrying'
-						),
+						console.warn('mux: failed to get a mux SharedWorker MessagePort within 1s, retrying'),
 						await D()
 					);
 				}
@@ -7695,7 +7693,7 @@ var t = D.HT,
 export {
 	t as $cinnabarLoadClient,
 	e as $cinnabarLoadController,
-	s as $cinnabarLoadWorker,
+	s as $purLoadWorker,
 	a as $cinnabarVersion,
 	w as CookieStore,
 	r as FakeServiceWorker,
