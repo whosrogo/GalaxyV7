@@ -10,7 +10,7 @@
 	import Home from '$lib/utils/browser/home.svelte';
 	import { loadSetting, saveSetting } from '$lib/utils/localspace.js';
 	import star from '$lib/img/icons/star.png';
-	import searchIcon from '$lib/img/icons/search.png';
+	import searchIcon from '$lib/img/icons/s.png';
 	import extensions from '$lib/img/icons/puzzle.png';
 	import {
 		deleteTab,

@@ -9,7 +9,7 @@
 		isTabDragging
 	} from '$lib/stores/index.js';
 	import faviconFetch from 'favicon-fetch';
-	import defaultIcon from '$lib/img/icons/earthWhite.png';
+	import defaultIcon from '$lib/img/icons/ew.png';
 	import gsap from 'gsap';
 	import { compile } from 'svelte/compiler';
 	let { id, displayUrl = '', title = 'New Tab', onDrop } = $props();

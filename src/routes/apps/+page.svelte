@@ -7,7 +7,7 @@
 	import { createCinnabarController } from '$lib/lethe/poly';
 	import { createPrismController, setPrismTransport, getPrismController } from '$lib/lethe/prism';
 
-	import search from '$lib/img/icons/search.png';
+	import search from '$lib/img/icons/s.png';
 	import pin from '$lib/img/icons/pin.png';
 	import '$lib/style/apps.css';
 	const pinsKey = 'galaxy_appPins';

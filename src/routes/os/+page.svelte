@@ -13,13 +13,13 @@
 	import '$lib/style/os.css';
 	import { onMount } from 'svelte';
 	import mainBG from '$lib/img/bg/default.jpg';
-	import browser from '$lib/img/icons/earthWhite.png';
-	import g from '$lib/img/icons/controller.png';
-	import a from '$lib/img/icons/apps.png';
-	import s from '$lib/img/icons/settings.png';
+	import browser from '$lib/img/icons/ew.png';
+	import g from '$lib/img/icons/co.png';
+	import a from '$lib/img/icons/ap.png';
+	import s from '$lib/img/icons/set.png';
 	import y from '$lib/img/icons/swap.png';
 	import p from '$lib/img/icons/pyrite.png';
-	import sp from '$lib/img/icons/nvidia.png';
+	import sp from '$lib/img/icons/ni.png';
 	import rp from '$lib/img/icons/ripple.png';
 	import lk from '$lib/img/icons/link.png';
 	import { get } from 'svelte/store';

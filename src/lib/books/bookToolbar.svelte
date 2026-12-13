@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { formatTag } from './catalog';
 	import FillerName from './fillerName.svelte';
-	import searchIcon from '$lib/img/icons/search.png';
+	import searchIcon from '$lib/img/icons/s.png';
 	import shuffle from '$lib/img/icons/shuffle.png';
 	import y from '$lib/img/icons/swap.png';
 

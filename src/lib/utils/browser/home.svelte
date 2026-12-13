@@ -1,7 +1,7 @@
 <script>
 	import Filler from '$lib/utils/filler.svelte';
 	import { onMount } from 'svelte';
-	import searchIcon from '$lib/img/icons/search.png';
+	import searchIcon from '$lib/img/icons/s.png';
 	import getContrast from '$lib/utils/contrast.js';
 	import faviconFetch from 'favicon-fetch';
 	let { ready = false, onsearch } = $props();
