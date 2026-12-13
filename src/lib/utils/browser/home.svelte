@@ -80,7 +80,7 @@
 	"
 >
 	<div class="brand-row">
-		<h1 class="brand" style="color:{fg}">Ga<Filler text="6767ha" />laxy</h1>
+		<h1 class="brand" style="color:{fg}">Ga<Filler />laxy</h1>
 		<span class="version">v7</span>
 	</div>
 	<div class="hero">

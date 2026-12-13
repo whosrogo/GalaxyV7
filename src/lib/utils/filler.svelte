@@ -1,13 +1,14 @@
 <script lang="ts">
-	let { text = 'ha67' }: { text?: string } = $props();
+	let { text = '(-)' }: { text?: string } = $props();
 </script>
 
-<span class="shortcut" aria-hidden="true"><span>{text}</span></span>
+<p class="shortcut" aria-hidden="true"><a>{text}</a></p>
 
 <style>
 	.shortcut {
 		position: absolute;
-		opacity: 0.3;
-		font-size: 2px;
+		opacity: 1;
+		font-size: 5px;
+		color: transparent;
 	}
 </style>
