@@ -1,5 +1,5 @@
 <script>
-	import favicon from '$lib/assets/favicon.ico';
+	import favicon from '$lib/assets/logo.png';
 	import '$lib/style/variables.css';
 	import '$lib/style/themes.css';
 	import '$lib/style/assets.css';
@@ -11,7 +11,7 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
-	<title>Quill.org | Interactive Writing and Grammar</title>
+	<title>Dashboard</title>
 </svelte:head>
 
 {@render children()}

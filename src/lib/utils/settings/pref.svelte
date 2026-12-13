@@ -4,6 +4,7 @@
 	import { loadSetting, saveSetting } from '$lib/utils/localspace.js';
 	import { openAboutBlank, openBlob, saveTabPreset, setAntiClose } from '$lib/utils/cloak.js';
 	import { onMount } from 'svelte';
+	import favicon from '$lib/assets/logo.png';
 	let localAutoAB = $state(false);
 	let localAutoBlob = $state(false);
 	let localAntiClose = $state(false);
@@ -50,9 +51,9 @@
 
 	const tabPresets = [
 		{
-			label: 'Canva',
-			name: 'Canva',
-			icon: 'https://static.canva.com/domain-assets/canva/static/images/favicon-1.ico'
+			label: 'Default',
+			name: 'Dashboard',
+			icon: favicon
 		},
 		{
 			label: 'Desmos',
