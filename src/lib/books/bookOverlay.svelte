@@ -75,7 +75,7 @@
 				<span class="none"> {proxied ? 'ect' : 'oxy'} </span>
 			</button>
 
-			<button class="tbtn" onclick={requestFullscreen} aria-label="Fullscreen">
+			<button class="tbtn" onclick={requestFullscreen}>
 				<svg
 					viewBox="0 0 24 24"
 					width="14"

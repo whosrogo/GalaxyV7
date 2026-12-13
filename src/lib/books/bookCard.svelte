@@ -29,7 +29,6 @@
 		class="favBtn"
 		class:favorited={favorites.has(game.id)}
 		title={favorites.has(game.id) ? 'Unfavorite' : 'Favorite'}
-		aria-label={favorites.has(game.id) ? 'Remove from favorites' : 'Add to favorites'}
 		onclick={(e) => {
 			e.stopPropagation();
 			favorites.toggle(game.id);

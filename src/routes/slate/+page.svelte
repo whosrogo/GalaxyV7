@@ -454,7 +454,6 @@
 						class:on={popupInterceptor}
 						role="switch"
 						aria-checked={popupInterceptor}
-						aria-label="Toggle Popup Interceptor"
 						onclick={togglePopupInterceptor}
 					>
 						<span class="toggleKnob"></span>

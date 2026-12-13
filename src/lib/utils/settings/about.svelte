@@ -122,8 +122,8 @@
 </div>
 
 {#if modal}
-	<div class="modal" role="dialog" aria-modal="true" aria-label="External link">
-		<button class="modalBackdrop" aria-label="Close dialog" onclick={closeModal}></button>
+	<div class="modal" role="dialog" aria-modal="true" >
+		<button class="modalBackdrop"  onclick={closeModal}></button>
 		<div class="modalBox">
 			<p class="modalTitle">Leaving GalaxyV7</p>
 			{#if link}

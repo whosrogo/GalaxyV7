@@ -186,13 +186,12 @@
 		id="search"
 		type="search"
 		placeholder="Search categories or destinations..."
-		aria-label="Search directory"
 		bind:value={query}
 	/>
 	{#if popupBlocked}
 		<p class="desc popup-warning" role="alert" style="color:red">Allow popups for batch-open to work</p>
 	{/if}
-	<section id="categories" aria-label="Directory categories">
+	<section id="categories">
 		{#each filteredCategories as category (category.name)}
 			{#key term}
 				<details class="category" open={Boolean(term)}>
@@ -232,7 +231,6 @@
 <dialog
 	class="modal directory-modal"
 	bind:this={dialog}
-	aria-labelledby="modal-title"
 	aria-describedby="modal-description modal-url"
 	onclick={closeOnBackdrop}
 	onclose={resetModal}
